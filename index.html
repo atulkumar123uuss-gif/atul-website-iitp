@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal web</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="services.css"> -->
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+    <!-- <link rel="stylesheet" href="mywork.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="forscreen.css"> -->
+
+</head>
+<body>
+        <div id="header">
+            <div class="container">
+                <nav>
+                    <h1 id="atul">ATUL..</h1>
+                    <ul id="sidemenu">
+                        <li class="baricon"><a href="#header">Home</a></li>
+                        <li class="baricon"><a href="#about">About</a></li>
+                        <li class="baricon"><a href="#services">Services</a></li>
+                        <li class="baricon"><a href="#portfolio">Portfolio</a></li>
+                        <li class="baricon"><a href="#contact">Contact</a></li>
+                        <i class="fas ri-close-line" onclick="closemenu()"></i>
+                    </ul>
+                    <i class="fas ri-menu-line" onclick="openmenu()"></i>
+                </nav>
+                <div class="header-text">
+                    <p>Software engineer/ <br>Chip Designer</p>
+                    <h1>Hi, I'am <br> <span>Atul kumar </span> <br>from <code> IIT Patna </code> </h1>
+                </div>
+            </div>
+        </div>
+<!-- ------------------------------------about------------------ -->
+ 
+<div id="about">
+    <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img style="box-shadow: 20px 20px 30px 20px black;" src="image/WhatsApp Image 2025-12-23 at 5.58.52 PM.jpeg" alt="">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p id="sub-subtitle">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia, voluptas quis eaque, dolores nobis adipisci architecto provident cum esse, vero hic laudantium harum asperiores accusamus. Tenetur dicta quas, totam corporis soluta odit quae impedit ea dolore vero dignissimos pariatur, aliquid rerum vel nam facere eligendi beatae corrupti quos! Porro quia rem laboriosam! Est ducimus, quas nulla maiores aspernatur ipsam dignissimos quae commodi dolore animi similique, nam minus tenetur, ut laborum omnis voluptas. Perspiciatis, suscipit culpa.
+                    </p>
+                    <div class="tab-title">
+                        <li class="tab-links active-link" onclick="opentab('skills')">Skills</li>
+                        <li class="tab-links" onclick="opentab('experience')">Experience</li>
+                        <li class="tab-links" onclick="opentab('education')">Education</li>
+                    </div>
+                    <div class="tab-content active-tab" id="skills">
+                        <ul>
+                            <li><span>Web Development</span><br>Little more confindent in web pages development</li>
+                            <li><span>Codding</span><br>Having good knowledge in C++ and DSA</li>
+                            <li><span>Good cricket player</span><br>All rounder player</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-content" id="experience">
+                        <ul>
+                            <li><span>2025</span><br>College groups units</li>
+                            <li><span>2023-24</span><br>Nothing</li>
+                            <li><span>2021-22</span><br>School Experience</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-content" id="education">
+                        <ul>
+                            <li><span>2025</span><br>1-year b-tech student in IIT Patna</li>
+                            <li><span>2023-24</span><br>12th from G.M.Academy along with jee rank 1427 </li>
+                            <li><span>2021-22</span><br>10th from G.M.Academy</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+    </div>
+</div>
+<!-- ----------------------------------------------------servces------------------------------------------------------------- -->
+
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+            <div>
+                
+                   <m> <i class="ri-cpu-line"></i></m>
+                
+                <h2>Chip Design</h2>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut eligendi quae temporibus consequuntur. Ea, suscipit? Nam dicta similique omnis facere.</p>
+                <a href="#">Learn more</a>
+            </div>
+
+             <div>
+                <m><i class="ri-code-box-fill"></i></m>
+                <h2>Web Design</h2>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut eligendi quae temporibus consequuntur. Ea, suscipit? Nam dicta similique omnis facere.</p>
+                <a href="#">Learn more</a>
+            </div>
+
+             <div>
+
+                <m><i class="ri-app-store-fill"></i></m>
+                <h2>App Design</h2>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut eligendi quae temporibus consequuntur. Ea, suscipit? Nam dicta similique omnis facere.</p>
+                <a href="#">Learn more</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ---------------------------my work---------------------------------------- -->
+<div id="portfolio">
+    <div class="container">
+        <div class="sub-title">My work</div>
+        <div class="work-list">
+            <div class="work">
+                <img src="image/chip making.jpg">
+                <div class="layer">
+                    <h3>Chip Making</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem ipsam fugit ad nisi laborum consequuntur in quia ab repellendus ipsum.</p>
+                    <a href="#"><i class="ri-external-link-fill"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="image/web making.jpg">
+                <div class="layer">
+                    <h3>Web Making</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem ipsam fugit ad nisi laborum consequuntur in quia ab repellendus ipsum.</p>
+                    <a href="#"><i class="ri-external-link-fill"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="image/app making.jpg">
+                <div class="layer">
+                    <h3>App Making</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem ipsam fugit ad nisi laborum consequuntur in quia ab repellendus ipsum.</p>
+                    <a href="#"><i class="ri-external-link-fill"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="btn">See more</a>
+    </div>
+</div>
+
+
+<!-- ------------------------------------contact-------------------------- -->
+
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="ri-send-plane-fill"></i> Atulkumar.uuss@gmail.com</p>
+                <p><i class="ri-phone-fill"></i> 89XXXXXX26</p>
+                <a href="" class="social-icons"><i class="ri-facebook-circle-fill"></i></a>
+                <a href="" class="social-icons"><i class="ri-instagram-fill"></i></a>
+                <a href="" class="social-icons"><i class="ri-twitter-fill"></i></a>
+                <a href="https://www.linkedin.com/in/atul-kumar-b07688384/" class="social-icons"><i class="ri-linkedin-box-fill"></i></a>
+                <a href="" class="btn btn2" download >Download CV</a>
+            </div>
+            <div class="contact-right">
+                <form>
+                    <input type="text" name="Name" placeholder="Enter your name" required>
+                    <input type="email" name="email" placeholder="Enter your email">
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2 btn3">Submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>copyright @ Atul. Made with <i class="ri-heart-fill"></i> by me Atul </p>
+    </div>
+</div>
+
+<script>
+
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-content");
+
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+
+</script>
+<script>
+    var sidemenu =document.getElementById("sidemenu");
+
+    function openmenu(){
+        sidemenu.style.right="0";
+    }
+
+    function closemenu(){
+        sidemenu.style.right="-200px";
+    }
+</script>
+
+</body>
+
+</html>
